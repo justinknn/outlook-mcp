@@ -1,0 +1,27 @@
+[project]
+name = "outlook-mcp"
+version = "0.1.0"
+description = "Local MCP server for classic Outlook on Windows. Lets Claude and other MCP clients read, search and draft mail in every mailbox Outlook already knows, without passwords or API keys."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2,<2", "pywin32>=306"]
+keywords = ["mcp", "model-context-protocol", "outlook", "email", "claude", "windows"]
+classifiers = [
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Communications :: Email",
+]
+
+[project.urls]
+Repository = "https://github.com/justinknn/outlook-mcp"
+
+[project.scripts]
+outlook-mcp = "outlook_mcp:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["outlook_mcp"]
